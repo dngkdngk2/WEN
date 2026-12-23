@@ -20,6 +20,8 @@ jobs:
       id-token: write # 저장된 키 없이 GitHub의 신원 확인으로 로그인한다
     steps:
       - uses: actions/checkout@v7
+      # 사이트 파일만 골라 올린다. .git이나 인증 파일이 섞이지 않게 한다
+      - run: mkdir dist && cp -r *.html *.js *.png *.webmanifest *.txt fonts dist/
       - uses: google-github-actions/auth@v3
         with:
           workload_identity_provider: projects/${{ env.PROJECT_NUMBER }}/locations/global/workloadIdentityPools/github/providers/wen

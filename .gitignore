@@ -1,1 +1,3 @@
+dist/
 gha-creds-*.json
+firebase-debug.log

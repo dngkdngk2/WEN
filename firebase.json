@@ -1,7 +1,6 @@
 {
   "hosting": {
-    "public": ".",
-    "ignore": ["firebase.json", "README.md", "**/.*", "**/node_modules/**", "**/gha-creds-*.json"],
+    "public": "dist",
     "headers": [
       { "source": "**", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
     ]
