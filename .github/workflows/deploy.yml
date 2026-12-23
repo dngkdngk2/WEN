@@ -24,7 +24,7 @@ jobs:
       - run: mkdir dist && cp -r *.html *.js *.png *.webmanifest *.txt fonts dist/
       - uses: google-github-actions/auth@v3
         with:
-          workload_identity_provider: projects/${{ env.PROJECT_NUMBER }}/locations/global/workloadIdentityPools/github/providers/wen
+          workload_identity_provider: projects/${{ env.PROJECT_NUMBER }}/locations/global/workloadIdentityPools/github/providers/wen-github
           service_account: wen-deploy@${{ env.PROJECT_ID }}.iam.gserviceaccount.com
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
